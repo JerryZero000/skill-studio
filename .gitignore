@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.npm-cache/
+next-out.log
+next-err.log
+*.tsbuildinfo
+.env.local
+.env*.local
+dist/
+coverage/
